@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper styles */
+body { @apply bg-slate-50 text-slate-800; }
+.container { @apply max-w-5xl mx-auto p-4; }
